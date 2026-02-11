@@ -19,3 +19,9 @@ Paul Barrett (GWU), Eric Shlegel (UTSA)
 
 1) Type 2 proposals (10 pages)
 2) APRA proposal
+3) EX Hya multi-mission project, IXPE, Chandra, etc.
+   https://ui.adsabs.harvard.edu/abs/2025ApJ...993..248G/abstract
+   https://iopscience.iop.org/article/10.3847/2041-8213/aaa28f
+4) Let users generate their Julia model using Claude
+5) On-the-fly convolution of spectral models
+
