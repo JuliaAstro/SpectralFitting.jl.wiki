@@ -1,3 +1,12 @@
+# 2026-08-19
+
+(Barrett, )
+
+* GSoC status: SpectralBase, XRaySpectra, etc.
+* Black Hole in a Bottle: what's next?
+* JuliaCon 2026: brief summary
+* Code development with AI: Claude, etc.
+
 # 2026-02-11
 
 ## Participants
